@@ -1,75 +1,67 @@
-# Nuxt Minimal Starter
+# Nuxt Game Inventory
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Drag-and-drop game inventory UI built with **Nuxt 3**, **Vue 3 (Composition API + TS)**, and **Tailwind CSS**.  
+Designed as a FiveM/GTA-style inventory demo with grid slots, item cards, and a modular layout that’s easy to theme or integrate with a backend/NUI.
 
-## Setup
+<!-- Optional badges (keep or remove) -->
+![Nuxt](https://img.shields.io/badge/Nuxt-3-00DC82)
+![Vue](https://img.shields.io/badge/Vue-3-42b883)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-38bdf8)
+![License](https://img.shields.io/badge/License-MIT-informational)
 
-Make sure to install dependencies:
+---
+
+## Features
+
+- **Nuxt 3 + Vue 3** (Composition API, TypeScript-friendly)
+- **Grid/slot layout** for inventory & containers (stash/backpack/etc.)
+- **Drag & drop** item movement (via `vue-draggable-plus`)
+- **Composable state** (`useInventory`) for items, containers, and computed totals
+- **Responsive & themable** with Tailwind CSS
+- **Clean, componentized UI** (Layout, Header, Grid, ItemCard)
+- **Room for FiveM NUI integration** via `window.postMessage` or fetch bridges
+
+---
+
+## Tech Stack
+
+- **Framework:** Nuxt 3 / Vite
+- **UI:** Vue 3, Tailwind CSS
+- **DnD:** `vue-draggable-plus`
+- **Langs/Tooling:** TypeScript (optional), ESLint/Prettier (optional)
+
+---
+
+## MIT License
+
+Copyright (c) 2025 Petera Major
+---
+
+## Quick Start
+
+> Requires **Node 18+**. Use **pnpm** (recommended) or **npm**/**yarn**.
 
 ```bash
-# npm
+# 1) Clone
+git clone https://github.com/petera-major/Nuxt-gameinventory.git
+cd Nuxt-gameinventory
+
+# 2) Install deps
+pnpm install
+# or
 npm install
 
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
+# 3) Dev server
+pnpm dev
+# or
 npm run dev
 
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
+# 4) Production build & preview
+pnpm build && pnpm preview
+# or
+npm run build && npm run preview
 
 # bun
 bun run preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
